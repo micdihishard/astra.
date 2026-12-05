@@ -1,0 +1,198 @@
+{
+  "spec": 2,
+  "name": "Stillwater",
+  "description": "Deep slate with sea-glass accents.",
+  "authors": [
+    {
+      "name": "vez"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_BASE_LOWEST": [
+      "#101519",
+      "#101519",
+      "#101519"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#101519",
+      "#101519",
+      "#101519"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#101519",
+      "#101519",
+      "#101519"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#161C20",
+      "#161C20",
+      "#161C20"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#161C20",
+      "#161C20",
+      "#161C20"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#161C20",
+      "#161C20",
+      "#161C20"
+    ],
+    "CHAT_BACKGROUND": [
+      "#161C20",
+      "#161C20",
+      "#161C20"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#1C2429",
+      "#1C2429",
+      "#1C2429"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#1C2429",
+      "#1C2429",
+      "#1C2429"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#1C2429",
+      "#1C2429",
+      "#1C2429"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#1C2429",
+      "#1C2429",
+      "#1C2429"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#232D33",
+      "#232D33",
+      "#232D33"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#232D33",
+      "#232D33",
+      "#232D33"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#232D33",
+      "#232D33",
+      "#232D33"
+    ],
+    "INPUT_BACKGROUND": [
+      "#232D33",
+      "#232D33",
+      "#232D33"
+    ],
+    "BACKGROUND_SURFACE_HIGHER": [
+      "#29353B",
+      "#29353B",
+      "#29353B"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#29353B",
+      "#29353B",
+      "#29353B"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#303D43",
+      "#303D43",
+      "#303D43"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#161C20",
+      "#161C20",
+      "#161C20"
+    ],
+    "TEXT_NORMAL": [
+      "#E0E8E8",
+      "#E0E8E8",
+      "#E0E8E8"
+    ],
+    "TEXT_DEFAULT": [
+      "#E0E8E8",
+      "#E0E8E8",
+      "#E0E8E8"
+    ],
+    "HEADER_PRIMARY": [
+      "#E0E8E8",
+      "#E0E8E8",
+      "#E0E8E8"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#E0E8E8",
+      "#E0E8E8",
+      "#E0E8E8"
+    ],
+    "TEXT_SECONDARY": [
+      "#B8C7CA",
+      "#B8C7CA",
+      "#B8C7CA"
+    ],
+    "HEADER_SECONDARY": [
+      "#B8C7CA",
+      "#B8C7CA",
+      "#B8C7CA"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#B8C7CA",
+      "#B8C7CA",
+      "#B8C7CA"
+    ],
+    "TEXT_MUTED": [
+      "#99AAAF",
+      "#99AAAF",
+      "#99AAAF"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#99AAAF",
+      "#99AAAF",
+      "#99AAAF"
+    ],
+    "TEXT_LINK": [
+      "#94DFD1",
+      "#94DFD1",
+      "#94DFD1"
+    ],
+    "TEXT_BRAND": [
+      "#94DFD1",
+      "#94DFD1",
+      "#94DFD1"
+    ],
+    "MENTION_FOREGROUND": [
+      "#94DFD1",
+      "#94DFD1",
+      "#94DFD1"
+    ],
+    "MENTION_BACKGROUND": [
+      "#94DFD121",
+      "#94DFD121",
+      "#94DFD121"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#94DFD121",
+      "#94DFD121",
+      "#94DFD121"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#94DFD121",
+      "#94DFD121",
+      "#94DFD121"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#B8C7CA14",
+      "#B8C7CA14",
+      "#B8C7CA14"
+    ],
+    "BORDER_SUBTLE": [
+      "#B8C7CA14",
+      "#B8C7CA14",
+      "#B8C7CA14"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#B8C7CA14",
+      "#B8C7CA14",
+      "#B8C7CA14"
+    ]
+  },
+  "rawColors": {}
+}
